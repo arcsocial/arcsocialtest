@@ -92,6 +92,55 @@
             box-shadow: 0px 2px 4px rgba(0, 0, 0, 0.1);
             display: block;
         }
+        
+        .arc-instagram {
+          padding: 40px 16px;
+          background: #f5f8f3;
+        }
+        
+        .arc-instagram .section-heading {
+          text-align: center;
+          margin-bottom: 28px;
+        }
+        
+        .arc-instagram .section-heading h2 {
+          color: #31563c;
+          margin-bottom: 8px;
+        }
+        
+        .instagram-grid {
+          display: grid;
+          grid-template-columns:
+            repeat(2, minmax(0, 1fr));
+          gap: 20px;
+          max-width: 1100px;
+          margin: auto;
+          align-items: start;
+        }
+        
+        .instagram-grid blockquote {
+          margin: 0 auto !important;
+          width: 100% !important;
+          max-width: 540px !important;
+        }
+        
+        .instagram-follow {
+          text-align: center;
+          margin-top: 24px;
+        }
+        
+        .instagram-follow a {
+          color: #31563c;
+          font-weight: 600;
+          text-decoration: none;
+        }
+        
+        @media (max-width: 700px) {
+          .instagram-grid {
+            grid-template-columns: 1fr;
+          }
+        }
+
     </style>
 </head>
 <body>
@@ -146,6 +195,47 @@
             </ul>
         </div>    
     </section>
+
+<section class="arc-instagram">
+  <div class="section-heading">
+    <h2>Life at ARC Social</h2>
+    <p>आमच्या उपक्रमांची झलक</p>
+    <p>Stories, activities and moments from our community.</p>
+  </div>
+
+  <div class="instagram-grid">
+
+    <blockquote class="instagram-media"
+      data-instgrm-permalink="https://www.instagram.com/reel/DWtFV7igD2N/"
+      data-instgrm-version="14">
+    </blockquote>
+
+    <blockquote class="instagram-media"
+      data-instgrm-permalink="https://www.instagram.com/reel/DWQp8MXDAMH/"
+      data-instgrm-version="14">
+    </blockquote>
+
+    <blockquote class="instagram-media"
+      data-instgrm-permalink="https://www.instagram.com/reel/DWA_gMtjK8c/"
+      data-instgrm-version="14">
+    </blockquote>
+
+    <blockquote class="instagram-media"
+      data-instgrm-permalink="https://www.instagram.com/reel/DOoUDgijLED/"
+      data-instgrm-version="14">
+    </blockquote>
+
+  </div>
+
+  <div class="instagram-follow">
+    <a href="https://www.instagram.com/arcsoocial/"
+       target="_blank" rel="noopener">
+      Follow ARC Social on Instagram →
+    </a>
+  </div>
+</section>
+
+<script async src="https://www.instagram.com/embed.js"></script>
 
     <script>
         document.getElementById("languageToggle").addEventListener("change", function() {
